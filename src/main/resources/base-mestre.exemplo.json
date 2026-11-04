@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "updatedAt": "2026-01-01",
+  "personal": {
+    "fullName": "Maria Exemplo da Silva",
+    "headline": "Desenvolvedora Backend Java · Estudante de ADS",
+    "city": "Cidade Exemplo",
+    "state": "SP",
+    "workModes": ["remoto", "presencial na região", "híbrido na região"],
+    "phone": "(00) 00000-0000",
+    "email": "maria.exemplo@example.com",
+    "linkedin": "linkedin.com/in/exemplo",
+    "github": "github.com/exemplo",
+    "driverLicense": "B"
+  },
+  "target": {
+    "level": "estágio",
+    "areas": ["backend", "desenvolvimento de software"],
+    "notInterested": ["júnior", "freelance"]
+  },
+  "summaries": [
+    {
+      "id": "sum-backend",
+      "focus": ["backend", "java"],
+      "text": "Estudante de Análise e Desenvolvimento de Sistemas em busca de estágio em backend. Desenvolvo APIs em Java com Spring Boot e PostgreSQL."
+    }
+  ],
+  "skills": [
+    { "name": "Java", "category": "linguagem", "aliases": ["Java 21", "JDK"], "evidence": ["proj-exemplo"] },
+    { "name": "Spring Boot", "category": "backend", "aliases": ["Spring"], "evidence": ["proj-exemplo"] },
+    { "name": "APIs REST", "category": "backend", "aliases": ["REST", "API"], "evidence": ["proj-exemplo"] },
+    { "name": "PostgreSQL", "category": "banco de dados", "aliases": ["Postgres"], "evidence": ["proj-exemplo"] },
+    { "name": "Git", "category": "ferramentas", "aliases": ["versionamento"], "evidence": ["proj-exemplo"] }
+  ],
+  "languages": [
+    { "name": "Português", "level": "nativo" },
+    { "name": "Inglês", "level": "intermediário" }
+  ],
+  "projects": [
+    {
+      "id": "proj-exemplo",
+      "name": "Projeto Exemplo",
+      "subtitle": "API REST de exemplo",
+      "context": "Projeto pessoal",
+      "type": "pessoal",
+      "inProduction": false,
+      "url": "github.com/exemplo/projeto-exemplo",
+      "stack": ["Java 21", "Spring Boot", "PostgreSQL"],
+      "bullets": [
+        { "id": "exe-1", "text": "API REST em Spring Boot com cadastro e listagem paginada.", "skills": ["Spring Boot", "APIs REST"] },
+        { "id": "exe-2", "text": "Banco de dados relacional em PostgreSQL.", "skills": ["PostgreSQL"] }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-exemplo",
+      "role": "Assistente administrativo",
+      "company": "Empresa Exemplo",
+      "city": "Cidade Exemplo, SP",
+      "start": "2025-01",
+      "end": null,
+      "bullets": [
+        { "id": "exp-1", "text": "Suporte aos usuários internos nos sistemas da empresa.", "skills": ["suporte"] }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-exemplo",
+      "course": "Tecnologia em Análise e Desenvolvimento de Sistemas",
+      "institution": "Faculdade Exemplo",
+      "mode": "EAD",
+      "status": "cursando",
+      "start": "2026-01",
+      "currentSemester": 1,
+      "totalSemesters": 5,
+      "expectedEnd": "2028-12"
+    }
+  ],
+  "certifications": []
+}
